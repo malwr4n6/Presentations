@@ -10,6 +10,7 @@ Public archive of talks delivered at security conferences. All materials are sha
 
 | Conference | Title | Co-presenter | Recording | Slides |
 |---|---|---|---|---|
+| AVAR 2026 | [The State of the macOS *Fix Ecosystem and Apple’s Defenses](https://events.aavar.org/cybersecurity-conference/index.php/the-state-of-the-macos-fix-ecosystem-and-apples-defenses/) | — | — | [Folder](2026/AVAR-2026/) |
 | BSides Ahmedabad 2026 | Apple Intelligence Exposed: Reverse Engineering the AI Assistant | — | — | [PDF](2026/2026_BSides-Ahmedabad_Apple-Intelligence-Exposed-Reverse-Engineering-the-AI-Assistant.pdf) |
 | [BSides Hanoi 2026](https://www.bsideshanoi.net/en/agenda) | The Curious Case of Apple and Its Intelligence | — | [YouTube](https://www.youtube.com/watch?v=otHqDgSqOHk) | [PDF](2026/2026_BSides-Hanoi_The-Curious-Case-of-Apple-and-Its-Intelligence.pdf) |
 | [Black Hat Asia 2026](https://blackhat.com/asia-26/briefings/schedule/#the-curious-case-about-apple-and-its-intelligence-on-demand-only-50679) | The Curious Case About Apple and Its Intelligence | Debasis Parida | — | [PDF](2026/2026_BlackHat-Asia_The-Curious-Case-About-Apple-and-Its-Intelligence.pdf) |
